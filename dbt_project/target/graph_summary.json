@@ -1,0 +1,1 @@
+{"_invocation_id": "8a63ca4a-1db2-465b-aad7-e4ada2792f90", "linked": {"0": {"name": "model.customer_churn.stg_customers", "type": "model"}, "1": {"name": "model.customer_churn.fct_customer_churn", "type": "model"}, "2": {"name": "model.customer_churn.int_customer_features", "type": "model"}, "3": {"name": "seed.customer_churn.Telco_customer_churn", "type": "seed"}}}

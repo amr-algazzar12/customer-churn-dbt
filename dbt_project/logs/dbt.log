@@ -1,0 +1,838 @@
+[0m06:04:32.402771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79e074d91460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79e0734809e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79e07231fb30>]}
+
+
+============================== 06:04:32.405496 | 572f0190-e335-4ac7-9368-261afd7de797 ==============================
+[0m06:04:32.405496 [info ] [MainThread]: Running with dbt=1.8.7
+[0m06:04:32.406127 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/workspaces/customer-churn-dbt/dbt_project/logs', 'version_check': 'True', 'profiles_dir': '/workspaces/customer-churn-dbt/dbt_project', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m06:04:32.413885 [info ] [MainThread]: dbt version: 1.8.7
+[0m06:04:32.414364 [info ] [MainThread]: python version: 3.12.1
+[0m06:04:32.414787 [info ] [MainThread]: python path: /usr/local/python/3.12.1/bin/python3
+[0m06:04:32.415192 [info ] [MainThread]: os info: Linux-6.8.0-1030-azure-x86_64-with-glibc2.39
+[0m06:04:32.554610 [info ] [MainThread]: Using profiles dir at /workspaces/customer-churn-dbt/dbt_project
+[0m06:04:32.555579 [info ] [MainThread]: Using profiles.yml file at /workspaces/customer-churn-dbt/dbt_project/profiles.yml
+[0m06:04:32.556340 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/customer-churn-dbt/dbt_project/dbt_project.yml
+[0m06:04:32.559841 [info ] [MainThread]: adapter type: duckdb
+[0m06:04:32.560339 [info ] [MainThread]: adapter version: 1.8.3
+[0m06:04:32.654846 [info ] [MainThread]: Configuration:
+[0m06:04:32.655592 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m06:04:32.656115 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m06:04:32.656637 [info ] [MainThread]: Required dependencies:
+[0m06:04:32.657160 [debug] [MainThread]: Executing "git --help"
+[0m06:04:32.659608 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m06:04:32.660108 [debug] [MainThread]: STDERR: "b''"
+[0m06:04:32.660559 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m06:04:32.661091 [info ] [MainThread]: Connection:
+[0m06:04:32.661669 [info ] [MainThread]:   database: churn
+[0m06:04:32.662136 [info ] [MainThread]:   schema: main
+[0m06:04:32.662782 [info ] [MainThread]:   path: ../data/churn.duckdb
+[0m06:04:32.663505 [info ] [MainThread]:   config_options: None
+[0m06:04:32.664109 [info ] [MainThread]:   extensions: None
+[0m06:04:32.664546 [info ] [MainThread]:   settings: {}
+[0m06:04:32.664940 [info ] [MainThread]:   external_root: .
+[0m06:04:32.665350 [info ] [MainThread]:   use_credential_provider: None
+[0m06:04:32.665739 [info ] [MainThread]:   attach: None
+[0m06:04:32.666125 [info ] [MainThread]:   filesystems: None
+[0m06:04:32.666603 [info ] [MainThread]:   remote: None
+[0m06:04:32.667014 [info ] [MainThread]:   plugins: None
+[0m06:04:32.667441 [info ] [MainThread]:   disable_transactions: False
+[0m06:04:32.668253 [info ] [MainThread]: Registered adapter: duckdb=1.8.3
+[0m06:04:32.762106 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m06:04:33.000186 [debug] [MainThread]: Using duckdb connection "debug"
+[0m06:04:33.000800 [debug] [MainThread]: On debug: select 1 as id
+[0m06:04:33.001242 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:04:33.049442 [debug] [MainThread]: SQL status: OK in 0.048 seconds
+[0m06:04:33.050683 [debug] [MainThread]: On debug: Close
+[0m06:04:33.052181 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m06:04:33.052694 [info ] [MainThread]: [32mAll checks passed![0m
+[0m06:04:33.053679 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.7013764, "process_user_time": 2.767277, "process_kernel_time": 0.221621, "process_mem_max_rss": "155760", "process_in_blocks": "63448", "process_out_blocks": "48"}
+[0m06:04:33.054307 [debug] [MainThread]: Command `dbt debug` succeeded at 06:04:33.054163 after 0.70 seconds
+[0m06:04:33.054760 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m06:04:33.055224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79e07297b500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79e0722b8320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79e06eabff80>]}
+[0m06:04:33.055754 [debug] [MainThread]: Flushing usage events
+[0m06:05:12.040996 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a87a34710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a864b8830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a85e45a00>]}
+
+
+============================== 06:05:12.045620 | b94de80c-f237-4fe7-a393-914f45c390b3 ==============================
+[0m06:05:12.045620 [info ] [MainThread]: Running with dbt=1.8.7
+[0m06:05:12.046519 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/workspaces/customer-churn-dbt/dbt_project', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/workspaces/customer-churn-dbt/dbt_project/logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt seed', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m06:05:12.296098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a8569c9e0>]}
+[0m06:05:12.355973 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a8583b0b0>]}
+[0m06:05:12.359563 [info ] [MainThread]: Registered adapter: duckdb=1.8.3
+[0m06:05:12.457929 [debug] [MainThread]: checksum: 4af21dafb485259c48497ac86b711ddb1982f3d0f1c0ca4e09356de488b753c0, vars: {}, profile: , target: , version: 1.8.7
+[0m06:05:12.459054 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m06:05:12.459780 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a82056f00>]}
+[0m06:05:13.522680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a8575daf0>]}
+[0m06:05:13.679143 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a7efff110>]}
+[0m06:05:13.679952 [info ] [MainThread]: Found 3 models, 1 seed, 421 macros
+[0m06:05:13.680579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a7f163410>]}
+[0m06:05:13.682468 [info ] [MainThread]: 
+[0m06:05:13.683259 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m06:05:13.684352 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn'
+[0m06:05:13.727315 [debug] [ThreadPool]: Using duckdb connection "list_churn"
+[0m06:05:13.727886 [debug] [ThreadPool]: On list_churn: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where catalog_name = '"churn"'
+    
+  
+  
+[0m06:05:13.728364 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:05:13.736699 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:05:13.738087 [debug] [ThreadPool]: On list_churn: Close
+[0m06:05:13.739794 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_churn, now create_churn_main_raw)
+[0m06:05:13.740405 [debug] [ThreadPool]: Creating schema "database: "churn"
+schema: "main_raw"
+"
+[0m06:05:13.747157 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:05:13.747656 [debug] [ThreadPool]: On create_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "create_churn_main_raw"} */
+
+    
+        select type from duckdb_databases()
+        where database_name='churn'
+        and type='sqlite'
+    
+  
+[0m06:05:13.748096 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:05:13.753668 [debug] [ThreadPool]: SQL status: OK in 0.006 seconds
+[0m06:05:13.755562 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:05:13.756183 [debug] [ThreadPool]: On create_churn_main_raw: BEGIN
+[0m06:05:13.756983 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:05:13.757446 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:05:13.757877 [debug] [ThreadPool]: On create_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "create_churn_main_raw"} */
+
+    
+    
+        create schema if not exists "churn"."main_raw"
+    
+[0m06:05:13.758532 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:05:13.759508 [debug] [ThreadPool]: On create_churn_main_raw: COMMIT
+[0m06:05:13.759955 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:05:13.760411 [debug] [ThreadPool]: On create_churn_main_raw: COMMIT
+[0m06:05:13.763188 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m06:05:13.763682 [debug] [ThreadPool]: On create_churn_main_raw: Close
+[0m06:05:13.773283 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_churn_main_raw, now list_churn_main_staging)
+[0m06:05:13.773971 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_marts'
+[0m06:05:13.779777 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_intermediate'
+[0m06:05:13.780315 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_staging"
+[0m06:05:13.781105 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_raw'
+[0m06:05:13.783005 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_marts"
+[0m06:05:13.786214 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_intermediate"
+[0m06:05:13.786705 [debug] [ThreadPool]: On list_churn_main_staging: BEGIN
+[0m06:05:13.788563 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_raw"
+[0m06:05:13.789057 [debug] [ThreadPool]: On list_churn_main_marts: BEGIN
+[0m06:05:13.789617 [debug] [ThreadPool]: On list_churn_main_intermediate: BEGIN
+[0m06:05:13.790063 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:05:13.790534 [debug] [ThreadPool]: On list_churn_main_raw: BEGIN
+[0m06:05:13.790957 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:05:13.791418 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:05:13.791976 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:05:13.796780 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m06:05:13.797336 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_staging"
+[0m06:05:13.797928 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m06:05:13.798379 [debug] [ThreadPool]: On list_churn_main_staging: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_staging"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_staging'
+    and table_catalog = 'churn'
+  
+[0m06:05:13.798790 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m06:05:13.799300 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_marts"
+[0m06:05:13.799920 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:05:13.800640 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_intermediate"
+[0m06:05:13.801160 [debug] [ThreadPool]: On list_churn_main_marts: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_marts"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_marts'
+    and table_catalog = 'churn'
+  
+[0m06:05:13.801696 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_raw"
+[0m06:05:13.802255 [debug] [ThreadPool]: On list_churn_main_intermediate: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_intermediate"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_intermediate'
+    and table_catalog = 'churn'
+  
+[0m06:05:13.803219 [debug] [ThreadPool]: On list_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_raw"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_raw'
+    and table_catalog = 'churn'
+  
+[0m06:05:13.838302 [debug] [ThreadPool]: SQL status: OK in 0.035 seconds
+[0m06:05:13.839275 [debug] [ThreadPool]: SQL status: OK in 0.035 seconds
+[0m06:05:13.840008 [debug] [ThreadPool]: SQL status: OK in 0.035 seconds
+[0m06:05:13.841817 [debug] [ThreadPool]: On list_churn_main_marts: ROLLBACK
+[0m06:05:13.843357 [debug] [ThreadPool]: On list_churn_main_intermediate: ROLLBACK
+[0m06:05:13.844841 [debug] [ThreadPool]: On list_churn_main_raw: ROLLBACK
+[0m06:05:13.846205 [debug] [ThreadPool]: SQL status: OK in 0.046 seconds
+[0m06:05:13.847905 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_marts'
+[0m06:05:13.849053 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_raw'
+[0m06:05:13.849997 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_intermediate'
+[0m06:05:13.851286 [debug] [ThreadPool]: On list_churn_main_staging: ROLLBACK
+[0m06:05:13.851699 [debug] [ThreadPool]: On list_churn_main_marts: Close
+[0m06:05:13.852162 [debug] [ThreadPool]: On list_churn_main_raw: Close
+[0m06:05:13.852650 [debug] [ThreadPool]: On list_churn_main_intermediate: Close
+[0m06:05:13.853655 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_staging'
+[0m06:05:13.854469 [debug] [ThreadPool]: On list_churn_main_staging: Close
+[0m06:05:13.858045 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a7e699610>]}
+[0m06:05:13.858668 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:05:13.859112 [debug] [MainThread]: On master: BEGIN
+[0m06:05:13.859572 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:05:13.865013 [debug] [MainThread]: SQL status: OK in 0.005 seconds
+[0m06:05:13.865517 [debug] [MainThread]: On master: COMMIT
+[0m06:05:13.865990 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:05:13.866442 [debug] [MainThread]: On master: COMMIT
+[0m06:05:13.867110 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:05:13.867597 [debug] [MainThread]: On master: Close
+[0m06:05:13.869094 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m06:05:13.869631 [info ] [MainThread]: 
+[0m06:05:13.872028 [debug] [Thread-1 (]: Began running node seed.customer_churn.Telco_customer_churn
+[0m06:05:13.872708 [info ] [Thread-1 (]: 1 of 1 START seed file main_raw.Telco_customer_churn ........................... [RUN]
+[0m06:05:13.873332 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_churn_main_intermediate, now seed.customer_churn.Telco_customer_churn)
+[0m06:05:13.873820 [debug] [Thread-1 (]: Began compiling node seed.customer_churn.Telco_customer_churn
+[0m06:05:13.874324 [debug] [Thread-1 (]: Began executing node seed.customer_churn.Telco_customer_churn
+[0m06:05:14.428408 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:05:14.429148 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: BEGIN
+[0m06:05:14.429873 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:05:14.437374 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m06:05:14.437881 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:05:14.438359 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "node_id": "seed.customer_churn.Telco_customer_churn"} */
+
+    create table "churn"."main_raw"."Telco_customer_churn" ("CustomerID" text,"Count" integer,"Country" text,"State" text,"City" text,"Zip Code" integer,"Lat Long" text,"Latitude" float8,"Longitude" float8,"Gender" text,"Senior Citizen" text,"Partner" text,"Dependents" text,"Tenure Months" integer,"Phone Service" text,"Multiple Lines" text,"Internet Service" text,"Online Security" text,"Online Backup" text,"Device Protection" text,"Tech Support" text,"Streaming TV" text,"Streaming Movies" text,"Contract" text,"Paperless Billing" text,"Payment Method" text,"Monthly Charges" float8,"Total Charges" float8,"Churn Label" text,"Churn Value" integer,"Churn Score" integer,"CLTV" integer,"Churn Reason" text)
+  
+[0m06:05:14.439495 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:05:14.451971 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:05:14.452499 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: 
+          COPY "churn"."main_raw"."Telco_customer_churn" FROM '/workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m06:05:14.486245 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: 
+          COPY "churn"."main_raw"."Telco_customer_churn" FROM '/workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+[0m06:05:14.486864 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m06:05:14.487556 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: ROLLBACK
+[0m06:05:14.492695 [debug] [Thread-1 (]: Failed to rollback 'seed.customer_churn.Telco_customer_churn'
+[0m06:05:14.493215 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: Close
+[0m06:05:14.497341 [debug] [Thread-1 (]: Runtime Error in seed Telco_customer_churn (seeds/Telco_customer_churn.csv)
+  Conversion Error: CSV Error on Line: 2236
+  Original Line: 4472-LVYGI,1,United States,California,San Bernardino,92408,"34.084909, -117.258107",34.084909,-117.258107,Female,No,Yes,No,0,No,No phone service,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),52.55, ,No,0,36,2578,
+  Error when converting column "Total Charges". Could not convert string " " to 'DOUBLE'
+  
+  Column Total Charges is being converted as type DOUBLE
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  
+    file = /workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = \0 (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 1 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 5 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 10 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 11 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 12 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 13 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 14 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 24 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 27 Set type: DOUBLE Sniffed type: VARCHAR
+  Column at position: 28 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 29 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 30 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 31 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m06:05:14.499001 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b94de80c-f237-4fe7-a393-914f45c390b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a864971a0>]}
+[0m06:05:14.499725 [error] [Thread-1 (]: 1 of 1 ERROR loading seed file main_raw.Telco_customer_churn ................... [[31mERROR[0m in 0.62s]
+[0m06:05:14.500557 [debug] [Thread-1 (]: Finished running node seed.customer_churn.Telco_customer_churn
+[0m06:05:14.502698 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:05:14.503164 [debug] [MainThread]: On master: BEGIN
+[0m06:05:14.503621 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m06:05:14.509404 [debug] [MainThread]: SQL status: OK in 0.006 seconds
+[0m06:05:14.509946 [debug] [MainThread]: On master: COMMIT
+[0m06:05:14.510519 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:05:14.510966 [debug] [MainThread]: On master: COMMIT
+[0m06:05:14.511622 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:05:14.512143 [debug] [MainThread]: On master: Close
+[0m06:05:14.513699 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m06:05:14.514113 [debug] [MainThread]: Connection 'list_churn_main_staging' was properly closed.
+[0m06:05:14.514506 [debug] [MainThread]: Connection 'list_churn_main_marts' was properly closed.
+[0m06:05:14.514862 [debug] [MainThread]: Connection 'seed.customer_churn.Telco_customer_churn' was properly closed.
+[0m06:05:14.515210 [debug] [MainThread]: Connection 'list_churn_main_raw' was properly closed.
+[0m06:05:14.515645 [info ] [MainThread]: 
+[0m06:05:14.516078 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 0.83 seconds (0.83s).
+[0m06:05:14.516891 [debug] [MainThread]: Command end result
+[0m06:05:14.539717 [info ] [MainThread]: 
+[0m06:05:14.540290 [info ] [MainThread]: [31mCompleted with 1 error and 0 warnings:[0m
+[0m06:05:14.540737 [info ] [MainThread]: 
+[0m06:05:14.541320 [error] [MainThread]:   Runtime Error in seed Telco_customer_churn (seeds/Telco_customer_churn.csv)
+  Conversion Error: CSV Error on Line: 2236
+  Original Line: 4472-LVYGI,1,United States,California,San Bernardino,92408,"34.084909, -117.258107",34.084909,-117.258107,Female,No,Yes,No,0,No,No phone service,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),52.55, ,No,0,36,2578,
+  Error when converting column "Total Charges". Could not convert string " " to 'DOUBLE'
+  
+  Column Total Charges is being converted as type DOUBLE
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  
+    file = /workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = \0 (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 1 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 5 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 10 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 11 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 12 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 13 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 14 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 24 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 27 Set type: DOUBLE Sniffed type: VARCHAR
+  Column at position: 28 Set type: VARCHAR Sniffed type: BOOLEAN
+  Column at position: 29 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 30 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 31 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m06:05:14.541867 [info ] [MainThread]: 
+[0m06:05:14.542337 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 TOTAL=1
+[0m06:05:14.543283 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_wall_clock_time": 2.5575926, "process_user_time": 4.86878, "process_kernel_time": 0.295047, "process_mem_max_rss": "203300", "process_in_blocks": "10800", "process_out_blocks": "3064", "command_success": false}
+[0m06:05:14.543834 [debug] [MainThread]: Command `dbt seed` failed at 06:05:14.543734 after 2.56 seconds
+[0m06:05:14.544310 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a85e738c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a7f1e9df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x740a7e787d70>]}
+[0m06:05:14.544784 [debug] [MainThread]: Flushing usage events
+[0m06:05:55.002296 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e46a94c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e4497c8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e4497d0a0>]}
+
+
+============================== 06:05:55.005092 | 582aa3f1-f6f8-4071-b788-760d9688439d ==============================
+[0m06:05:55.005092 [info ] [MainThread]: Running with dbt=1.8.7
+[0m06:05:55.005800 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/workspaces/customer-churn-dbt/dbt_project/logs', 'debug': 'False', 'profiles_dir': '/workspaces/customer-churn-dbt/dbt_project', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt seed -show', 'send_anonymous_usage_stats': 'True'}
+[0m06:05:55.212885 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '582aa3f1-f6f8-4071-b788-760d9688439d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e45546600>]}
+[0m06:05:55.275206 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '582aa3f1-f6f8-4071-b788-760d9688439d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e40a4d970>]}
+[0m06:05:55.278712 [info ] [MainThread]: Registered adapter: duckdb=1.8.3
+[0m06:05:55.375831 [debug] [MainThread]: checksum: 4af21dafb485259c48497ac86b711ddb1982f3d0f1c0ca4e09356de488b753c0, vars: {}, profile: , target: , version: 1.8.7
+[0m06:05:55.468867 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m06:05:55.469389 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m06:05:55.503866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '582aa3f1-f6f8-4071-b788-760d9688439d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e3e9b5130>]}
+[0m06:05:55.581575 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '582aa3f1-f6f8-4071-b788-760d9688439d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e3e6613a0>]}
+[0m06:05:55.582216 [info ] [MainThread]: Found 3 models, 1 seed, 421 macros
+[0m06:05:55.582919 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '582aa3f1-f6f8-4071-b788-760d9688439d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e40a5a3c0>]}
+[0m06:05:55.583933 [warn ] [MainThread]: The selection criterion 'how' does not match any enabled nodes
+[0m06:05:55.585883 [info ] [MainThread]: 
+[0m06:05:55.586680 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m06:05:55.589563 [debug] [MainThread]: Command end result
+[0m06:05:55.617741 [info ] [MainThread]: 
+[0m06:05:55.618431 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m06:05:55.618895 [info ] [MainThread]: 
+[0m06:05:55.619422 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=0 SKIP=0 TOTAL=0
+[0m06:05:55.620421 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": true, "command_wall_clock_time": 0.66755974, "process_user_time": 2.981538, "process_kernel_time": 0.241055, "process_mem_max_rss": "152948", "process_out_blocks": "1672", "process_in_blocks": "0"}
+[0m06:05:55.621018 [debug] [MainThread]: Command `dbt seed` succeeded at 06:05:55.620907 after 0.67 seconds
+[0m06:05:55.621540 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e46341820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e46ed8350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8e40aee3c0>]}
+[0m06:05:55.622022 [debug] [MainThread]: Flushing usage events
+[0m06:09:52.156593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a59a4fec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a5980f920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a58d245c0>]}
+
+
+============================== 06:09:52.159460 | 0e93378c-e32d-4aec-8a4c-231dc1d7d9cb ==============================
+[0m06:09:52.159460 [info ] [MainThread]: Running with dbt=1.8.7
+[0m06:09:52.160129 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/workspaces/customer-churn-dbt/dbt_project/logs', 'debug': 'False', 'profiles_dir': '/workspaces/customer-churn-dbt/dbt_project', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt seed', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m06:09:52.368661 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a54ece0c0>]}
+[0m06:09:52.427166 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a5855efc0>]}
+[0m06:09:52.430724 [info ] [MainThread]: Registered adapter: duckdb=1.8.3
+[0m06:09:52.528338 [debug] [MainThread]: checksum: 4af21dafb485259c48497ac86b711ddb1982f3d0f1c0ca4e09356de488b753c0, vars: {}, profile: , target: , version: 1.8.7
+[0m06:09:52.621732 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m06:09:52.622252 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m06:09:52.658294 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a5854dc40>]}
+[0m06:09:52.732079 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a52c2de20>]}
+[0m06:09:52.732980 [info ] [MainThread]: Found 3 models, 1 seed, 421 macros
+[0m06:09:52.733743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a54f82ab0>]}
+[0m06:09:52.735783 [info ] [MainThread]: 
+[0m06:09:52.736791 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m06:09:52.737770 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn'
+[0m06:09:52.778430 [debug] [ThreadPool]: Using duckdb connection "list_churn"
+[0m06:09:52.778961 [debug] [ThreadPool]: On list_churn: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where catalog_name = '"churn"'
+    
+  
+  
+[0m06:09:52.779425 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:09:52.787431 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:09:52.788818 [debug] [ThreadPool]: On list_churn: Close
+[0m06:09:52.790573 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_churn, now create_churn_main_raw)
+[0m06:09:52.791164 [debug] [ThreadPool]: Creating schema "database: "churn"
+schema: "main_raw"
+"
+[0m06:09:52.797899 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:09:52.798401 [debug] [ThreadPool]: On create_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "create_churn_main_raw"} */
+
+    
+        select type from duckdb_databases()
+        where database_name='churn'
+        and type='sqlite'
+    
+  
+[0m06:09:52.798840 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:09:52.803858 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m06:09:52.805248 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:09:52.805697 [debug] [ThreadPool]: On create_churn_main_raw: BEGIN
+[0m06:09:52.806309 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:09:52.806741 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:09:52.807167 [debug] [ThreadPool]: On create_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "create_churn_main_raw"} */
+
+    
+    
+        create schema if not exists "churn"."main_raw"
+    
+[0m06:09:52.807795 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:09:52.808729 [debug] [ThreadPool]: On create_churn_main_raw: COMMIT
+[0m06:09:52.809173 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:09:52.809622 [debug] [ThreadPool]: On create_churn_main_raw: COMMIT
+[0m06:09:52.810208 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:09:52.810674 [debug] [ThreadPool]: On create_churn_main_raw: Close
+[0m06:09:52.812693 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_churn_main_raw, now list_churn_main_raw)
+[0m06:09:52.813302 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_marts'
+[0m06:09:52.813954 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_staging'
+[0m06:09:52.819223 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_raw"
+[0m06:09:52.819969 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_intermediate'
+[0m06:09:52.821848 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_marts"
+[0m06:09:52.824608 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_staging"
+[0m06:09:52.825082 [debug] [ThreadPool]: On list_churn_main_raw: BEGIN
+[0m06:09:52.828522 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_intermediate"
+[0m06:09:52.828998 [debug] [ThreadPool]: On list_churn_main_marts: BEGIN
+[0m06:09:52.829473 [debug] [ThreadPool]: On list_churn_main_staging: BEGIN
+[0m06:09:52.829904 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:09:52.830362 [debug] [ThreadPool]: On list_churn_main_intermediate: BEGIN
+[0m06:09:52.830789 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:09:52.831211 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:09:52.831817 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:09:52.836708 [debug] [ThreadPool]: SQL status: OK in 0.006 seconds
+[0m06:09:52.837216 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_marts"
+[0m06:09:52.837779 [debug] [ThreadPool]: On list_churn_main_marts: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_marts"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_marts'
+    and table_catalog = 'churn'
+  
+[0m06:09:52.838276 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:09:52.838817 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:09:52.839453 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_raw"
+[0m06:09:52.839947 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:09:52.840647 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_staging"
+[0m06:09:52.841139 [debug] [ThreadPool]: On list_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_raw"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_raw'
+    and table_catalog = 'churn'
+  
+[0m06:09:52.841688 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_intermediate"
+[0m06:09:52.842404 [debug] [ThreadPool]: On list_churn_main_staging: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_staging"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_staging'
+    and table_catalog = 'churn'
+  
+[0m06:09:52.843067 [debug] [ThreadPool]: On list_churn_main_intermediate: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_intermediate"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_intermediate'
+    and table_catalog = 'churn'
+  
+[0m06:09:52.876491 [debug] [ThreadPool]: SQL status: OK in 0.033 seconds
+[0m06:09:52.878497 [debug] [ThreadPool]: On list_churn_main_raw: ROLLBACK
+[0m06:09:52.880796 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_raw'
+[0m06:09:52.881624 [debug] [ThreadPool]: On list_churn_main_raw: Close
+[0m06:09:52.882256 [debug] [ThreadPool]: SQL status: OK in 0.043 seconds
+[0m06:09:52.882800 [debug] [ThreadPool]: SQL status: OK in 0.039 seconds
+[0m06:09:52.883699 [debug] [ThreadPool]: SQL status: OK in 0.040 seconds
+[0m06:09:52.884940 [debug] [ThreadPool]: On list_churn_main_marts: ROLLBACK
+[0m06:09:52.886171 [debug] [ThreadPool]: On list_churn_main_intermediate: ROLLBACK
+[0m06:09:52.887422 [debug] [ThreadPool]: On list_churn_main_staging: ROLLBACK
+[0m06:09:52.888394 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_marts'
+[0m06:09:52.889386 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_intermediate'
+[0m06:09:52.890382 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_staging'
+[0m06:09:52.890830 [debug] [ThreadPool]: On list_churn_main_marts: Close
+[0m06:09:52.891295 [debug] [ThreadPool]: On list_churn_main_intermediate: Close
+[0m06:09:52.891745 [debug] [ThreadPool]: On list_churn_main_staging: Close
+[0m06:09:52.895078 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a51dea6c0>]}
+[0m06:09:52.895672 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:09:52.896079 [debug] [MainThread]: On master: BEGIN
+[0m06:09:52.896494 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:09:52.903054 [debug] [MainThread]: SQL status: OK in 0.007 seconds
+[0m06:09:52.903531 [debug] [MainThread]: On master: COMMIT
+[0m06:09:52.903939 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:09:52.904366 [debug] [MainThread]: On master: COMMIT
+[0m06:09:52.904933 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:09:52.905371 [debug] [MainThread]: On master: Close
+[0m06:09:52.906733 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m06:09:52.907193 [info ] [MainThread]: 
+[0m06:09:52.909446 [debug] [Thread-1 (]: Began running node seed.customer_churn.Telco_customer_churn
+[0m06:09:52.910073 [info ] [Thread-1 (]: 1 of 1 START seed file main_raw.Telco_customer_churn ........................... [RUN]
+[0m06:09:52.910640 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_churn_main_intermediate, now seed.customer_churn.Telco_customer_churn)
+[0m06:09:52.911092 [debug] [Thread-1 (]: Began compiling node seed.customer_churn.Telco_customer_churn
+[0m06:09:52.911649 [debug] [Thread-1 (]: Began executing node seed.customer_churn.Telco_customer_churn
+[0m06:09:53.432129 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:09:53.432797 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: BEGIN
+[0m06:09:53.433301 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:09:53.440054 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m06:09:53.440580 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:09:53.441083 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "node_id": "seed.customer_churn.Telco_customer_churn"} */
+
+    create table "churn"."main_raw"."Telco_customer_churn" ("CustomerID" text,"Count" integer,"Country" text,"State" text,"City" text,"Zip Code" integer,"Lat Long" text,"Latitude" float8,"Longitude" float8,"Gender" text,"Senior Citizen" text,"Partner" text,"Dependents" text,"Tenure Months" integer,"Phone Service" text,"Multiple Lines" text,"Internet Service" text,"Online Security" text,"Online Backup" text,"Device Protection" text,"Tech Support" text,"Streaming TV" text,"Streaming Movies" text,"Contract" text,"Paperless Billing" text,"Payment Method" text,"Monthly Charges" float8,"Total Charges" float8,"Churn Label" text,"Churn Value" integer,"Churn Score" integer,"CLTV" integer,"Churn Reason" text)
+  
+[0m06:09:53.442068 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:09:53.454761 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:09:53.455309 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: 
+          COPY "churn"."main_raw"."Telco_customer_churn" FROM '/workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m06:09:53.501776 [debug] [Thread-1 (]: SQL status: OK in 0.046 seconds
+[0m06:09:53.508133 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.customer_churn.Telco_customer_churn"
+[0m06:09:53.531074 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: COMMIT
+[0m06:09:53.531637 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:09:53.532116 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: COMMIT
+[0m06:09:53.567960 [debug] [Thread-1 (]: SQL status: OK in 0.035 seconds
+[0m06:09:53.570002 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: Close
+[0m06:09:53.625082 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0e93378c-e32d-4aec-8a4c-231dc1d7d9cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a59368290>]}
+[0m06:09:53.625868 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file main_raw.Telco_customer_churn ....................... [[32mINSERT 7043[0m in 0.71s]
+[0m06:09:53.626676 [debug] [Thread-1 (]: Finished running node seed.customer_churn.Telco_customer_churn
+[0m06:09:53.628259 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:09:53.628726 [debug] [MainThread]: On master: BEGIN
+[0m06:09:53.629148 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m06:09:53.635704 [debug] [MainThread]: SQL status: OK in 0.007 seconds
+[0m06:09:53.636170 [debug] [MainThread]: On master: COMMIT
+[0m06:09:53.636629 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:09:53.637052 [debug] [MainThread]: On master: COMMIT
+[0m06:09:53.637652 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:09:53.638099 [debug] [MainThread]: On master: Close
+[0m06:09:53.639420 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m06:09:53.639849 [debug] [MainThread]: Connection 'list_churn_main_raw' was properly closed.
+[0m06:09:53.640273 [debug] [MainThread]: Connection 'list_churn_main_marts' was properly closed.
+[0m06:09:53.640669 [debug] [MainThread]: Connection 'list_churn_main_staging' was properly closed.
+[0m06:09:53.641058 [debug] [MainThread]: Connection 'seed.customer_churn.Telco_customer_churn' was properly closed.
+[0m06:09:53.641534 [info ] [MainThread]: 
+[0m06:09:53.642014 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 0.90 seconds (0.90s).
+[0m06:09:53.642835 [debug] [MainThread]: Command end result
+[0m06:09:53.767952 [info ] [MainThread]: 
+[0m06:09:53.768697 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m06:09:53.769348 [info ] [MainThread]: 
+[0m06:09:53.769886 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m06:09:53.771014 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": true, "command_wall_clock_time": 1.6650465, "process_user_time": 4.030621, "process_kernel_time": 0.283113, "process_mem_max_rss": "210484", "process_in_blocks": "536", "process_out_blocks": "6656"}
+[0m06:09:53.771725 [debug] [MainThread]: Command `dbt seed` succeeded at 06:09:53.771615 after 1.67 seconds
+[0m06:09:53.772216 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a58d245c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a58d26300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x772a52b978c0>]}
+[0m06:09:53.772734 [debug] [MainThread]: Flushing usage events
+[0m06:10:20.234554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e95490a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e8d0e090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e8f66060>]}
+
+
+============================== 06:10:20.238279 | 8a63ca4a-1db2-465b-aad7-e4ada2792f90 ==============================
+[0m06:10:20.238279 [info ] [MainThread]: Running with dbt=1.8.7
+[0m06:10:20.239112 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': '/workspaces/customer-churn-dbt/dbt_project/logs', 'profiles_dir': '/workspaces/customer-churn-dbt/dbt_project', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt seed --show', 'send_anonymous_usage_stats': 'True'}
+[0m06:10:20.451104 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e89962a0>]}
+[0m06:10:20.509390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3eb6698e0>]}
+[0m06:10:20.512911 [info ] [MainThread]: Registered adapter: duckdb=1.8.3
+[0m06:10:20.610105 [debug] [MainThread]: checksum: 4af21dafb485259c48497ac86b711ddb1982f3d0f1c0ca4e09356de488b753c0, vars: {}, profile: , target: , version: 1.8.7
+[0m06:10:20.705315 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m06:10:20.705837 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m06:10:20.740669 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e50ee540>]}
+[0m06:10:20.816417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e2ee1310>]}
+[0m06:10:20.817012 [info ] [MainThread]: Found 3 models, 1 seed, 421 macros
+[0m06:10:20.817542 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e2d84350>]}
+[0m06:10:20.819220 [info ] [MainThread]: 
+[0m06:10:20.819927 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m06:10:20.820947 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn'
+[0m06:10:20.861555 [debug] [ThreadPool]: Using duckdb connection "list_churn"
+[0m06:10:20.862065 [debug] [ThreadPool]: On list_churn: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where catalog_name = '"churn"'
+    
+  
+  
+[0m06:10:20.862763 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:10:20.871431 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m06:10:20.872802 [debug] [ThreadPool]: On list_churn: Close
+[0m06:10:20.874440 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_churn, now create_churn_main_raw)
+[0m06:10:20.875001 [debug] [ThreadPool]: Creating schema "database: "churn"
+schema: "main_raw"
+"
+[0m06:10:20.881642 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:10:20.882079 [debug] [ThreadPool]: On create_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "create_churn_main_raw"} */
+
+    
+        select type from duckdb_databases()
+        where database_name='churn'
+        and type='sqlite'
+    
+  
+[0m06:10:20.882513 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:10:20.887679 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m06:10:20.888989 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:10:20.889430 [debug] [ThreadPool]: On create_churn_main_raw: BEGIN
+[0m06:10:20.890001 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:10:20.890427 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:10:20.890810 [debug] [ThreadPool]: On create_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "create_churn_main_raw"} */
+
+    
+    
+        create schema if not exists "churn"."main_raw"
+    
+[0m06:10:20.891455 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:10:20.892389 [debug] [ThreadPool]: On create_churn_main_raw: COMMIT
+[0m06:10:20.892813 [debug] [ThreadPool]: Using duckdb connection "create_churn_main_raw"
+[0m06:10:20.893196 [debug] [ThreadPool]: On create_churn_main_raw: COMMIT
+[0m06:10:20.893801 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:10:20.894211 [debug] [ThreadPool]: On create_churn_main_raw: Close
+[0m06:10:20.896182 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_churn_main_raw, now list_churn_main_staging)
+[0m06:10:20.896790 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_raw'
+[0m06:10:20.897429 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_intermediate'
+[0m06:10:20.902603 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_staging"
+[0m06:10:20.903360 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_churn_main_marts'
+[0m06:10:20.905222 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_raw"
+[0m06:10:20.907203 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_intermediate"
+[0m06:10:20.907710 [debug] [ThreadPool]: On list_churn_main_staging: BEGIN
+[0m06:10:20.910877 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_marts"
+[0m06:10:20.911390 [debug] [ThreadPool]: On list_churn_main_raw: BEGIN
+[0m06:10:20.911984 [debug] [ThreadPool]: On list_churn_main_intermediate: BEGIN
+[0m06:10:20.912695 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:10:20.913172 [debug] [ThreadPool]: On list_churn_main_marts: BEGIN
+[0m06:10:20.913648 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:10:20.914088 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:10:20.914696 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:10:20.920028 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m06:10:20.920579 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_staging"
+[0m06:10:20.921048 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m06:10:20.921589 [debug] [ThreadPool]: On list_churn_main_staging: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_staging"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_staging'
+    and table_catalog = 'churn'
+  
+[0m06:10:20.922051 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:10:20.922541 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m06:10:20.922928 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_raw"
+[0m06:10:20.923561 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_intermediate"
+[0m06:10:20.924050 [debug] [ThreadPool]: Using duckdb connection "list_churn_main_marts"
+[0m06:10:20.924780 [debug] [ThreadPool]: On list_churn_main_raw: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_raw"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_raw'
+    and table_catalog = 'churn'
+  
+[0m06:10:20.925328 [debug] [ThreadPool]: On list_churn_main_intermediate: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_intermediate"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_intermediate'
+    and table_catalog = 'churn'
+  
+[0m06:10:20.926076 [debug] [ThreadPool]: On list_churn_main_marts: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "connection_name": "list_churn_main_marts"} */
+select
+      'churn' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where table_schema = 'main_marts'
+    and table_catalog = 'churn'
+  
+[0m06:10:20.960563 [debug] [ThreadPool]: SQL status: OK in 0.034 seconds
+[0m06:10:20.962847 [debug] [ThreadPool]: On list_churn_main_intermediate: ROLLBACK
+[0m06:10:20.963391 [debug] [ThreadPool]: SQL status: OK in 0.036 seconds
+[0m06:10:20.963835 [debug] [ThreadPool]: SQL status: OK in 0.037 seconds
+[0m06:10:20.964328 [debug] [ThreadPool]: SQL status: OK in 0.041 seconds
+[0m06:10:20.965676 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_intermediate'
+[0m06:10:20.966881 [debug] [ThreadPool]: On list_churn_main_marts: ROLLBACK
+[0m06:10:20.968266 [debug] [ThreadPool]: On list_churn_main_raw: ROLLBACK
+[0m06:10:20.969516 [debug] [ThreadPool]: On list_churn_main_staging: ROLLBACK
+[0m06:10:20.969912 [debug] [ThreadPool]: On list_churn_main_intermediate: Close
+[0m06:10:20.970927 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_marts'
+[0m06:10:20.971930 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_raw'
+[0m06:10:20.972926 [debug] [ThreadPool]: Failed to rollback 'list_churn_main_staging'
+[0m06:10:20.973502 [debug] [ThreadPool]: On list_churn_main_marts: Close
+[0m06:10:20.974210 [debug] [ThreadPool]: On list_churn_main_raw: Close
+[0m06:10:20.974678 [debug] [ThreadPool]: On list_churn_main_staging: Close
+[0m06:10:20.977980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e9b21010>]}
+[0m06:10:20.978566 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:10:20.978990 [debug] [MainThread]: On master: BEGIN
+[0m06:10:20.979433 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:10:20.985493 [debug] [MainThread]: SQL status: OK in 0.006 seconds
+[0m06:10:20.985943 [debug] [MainThread]: On master: COMMIT
+[0m06:10:20.986381 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:10:20.986776 [debug] [MainThread]: On master: COMMIT
+[0m06:10:20.987342 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:10:20.987760 [debug] [MainThread]: On master: Close
+[0m06:10:20.989112 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m06:10:20.989669 [info ] [MainThread]: 
+[0m06:10:20.991886 [debug] [Thread-1 (]: Began running node seed.customer_churn.Telco_customer_churn
+[0m06:10:20.992537 [info ] [Thread-1 (]: 1 of 1 START seed file main_raw.Telco_customer_churn ........................... [RUN]
+[0m06:10:20.993147 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_churn_main_marts, now seed.customer_churn.Telco_customer_churn)
+[0m06:10:20.993649 [debug] [Thread-1 (]: Began compiling node seed.customer_churn.Telco_customer_churn
+[0m06:10:20.994107 [debug] [Thread-1 (]: Began executing node seed.customer_churn.Telco_customer_churn
+[0m06:10:21.423032 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:10:21.423638 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: BEGIN
+[0m06:10:21.424113 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:10:21.431428 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m06:10:21.431929 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:10:21.432403 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: /* {"app": "dbt", "dbt_version": "1.8.7", "profile_name": "customer_churn", "target_name": "dev", "node_id": "seed.customer_churn.Telco_customer_churn"} */
+truncate table "churn"."main_raw"."Telco_customer_churn"
+[0m06:10:21.433734 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:10:21.445957 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:10:21.446473 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: 
+          COPY "churn"."main_raw"."Telco_customer_churn" FROM '/workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m06:10:21.492455 [debug] [Thread-1 (]: SQL status: OK in 0.045 seconds
+[0m06:10:21.498748 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.customer_churn.Telco_customer_churn"
+[0m06:10:21.518319 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: COMMIT
+[0m06:10:21.518824 [debug] [Thread-1 (]: Using duckdb connection "seed.customer_churn.Telco_customer_churn"
+[0m06:10:21.519309 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: COMMIT
+[0m06:10:21.561643 [debug] [Thread-1 (]: SQL status: OK in 0.042 seconds
+[0m06:10:21.564803 [debug] [Thread-1 (]: On seed.customer_churn.Telco_customer_churn: Close
+[0m06:10:21.641173 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8a63ca4a-1db2-465b-aad7-e4ada2792f90', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e954bcb0>]}
+[0m06:10:21.641928 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file main_raw.Telco_customer_churn ....................... [[32mINSERT 7043[0m in 0.65s]
+[0m06:10:21.642670 [debug] [Thread-1 (]: Finished running node seed.customer_churn.Telco_customer_churn
+[0m06:10:21.644164 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:10:21.644676 [debug] [MainThread]: On master: BEGIN
+[0m06:10:21.645100 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m06:10:21.652021 [debug] [MainThread]: SQL status: OK in 0.007 seconds
+[0m06:10:21.652520 [debug] [MainThread]: On master: COMMIT
+[0m06:10:21.652944 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:10:21.653382 [debug] [MainThread]: On master: COMMIT
+[0m06:10:21.653995 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:10:21.654462 [debug] [MainThread]: On master: Close
+[0m06:10:21.655712 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m06:10:21.656134 [debug] [MainThread]: Connection 'list_churn_main_staging' was properly closed.
+[0m06:10:21.656567 [debug] [MainThread]: Connection 'list_churn_main_raw' was properly closed.
+[0m06:10:21.656953 [debug] [MainThread]: Connection 'list_churn_main_intermediate' was properly closed.
+[0m06:10:21.657368 [debug] [MainThread]: Connection 'seed.customer_churn.Telco_customer_churn' was properly closed.
+[0m06:10:21.657810 [info ] [MainThread]: 
+[0m06:10:21.658305 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 0.84 seconds (0.84s).
+[0m06:10:21.659084 [debug] [MainThread]: Command end result
+[0m06:10:21.768057 [info ] [MainThread]: 
+[0m06:10:21.768664 [info ] [MainThread]: Random sample of table: main_raw.Telco_customer_churn
+[0m06:10:21.769140 [info ] [MainThread]: -----------------------------------------------------
+[0m06:10:21.810168 [info ] [MainThread]: 
+[0m06:10:21.810782 [info ] [MainThread]: 
+[0m06:10:21.811360 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m06:10:21.811841 [info ] [MainThread]: 
+[0m06:10:21.812372 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m06:10:21.813379 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": true, "command_wall_clock_time": 1.6296294, "process_user_time": 3.963147, "process_kernel_time": 0.286082, "process_mem_max_rss": "217724", "process_in_blocks": "664", "process_out_blocks": "7264"}
+[0m06:10:21.813961 [debug] [MainThread]: Command `dbt seed` succeeded at 06:10:21.813853 after 1.63 seconds
+[0m06:10:21.814469 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e20b6a20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e1e06ba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ab3e1fb83e0>]}
+[0m06:10:21.814956 [debug] [MainThread]: Flushing usage events

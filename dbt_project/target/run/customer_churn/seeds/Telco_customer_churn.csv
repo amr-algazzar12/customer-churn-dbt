@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "churn"."main_raw"."Telco_customer_churn";
+    -- dbt seed --
+    
+          COPY "churn"."main_raw"."Telco_customer_churn" FROM '/workspaces/customer-churn-dbt/dbt_project/seeds/Telco_customer_churn.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
